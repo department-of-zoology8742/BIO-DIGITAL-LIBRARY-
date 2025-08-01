@@ -1,0 +1,130 @@
+<button onclick="goBack()" style="margin: 10px;">⬅️ Back</button>
+DOCTYPE html>
+<html lang="en">
+<head<style>
+.navbar {
+  background-color: #004d40;
+  overflow-x: auto;
+  white-space: nowrap;
+  padding: 10px 0;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar a {
+  display: inline-block;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  background-color: #00796b;
+}
+</style..dark-mode {
+  background-color: #121212;
+  color: #e0e0e0;
+}
+
+.dark-mode .navbar {
+  background-color: #1e1e1e;
+}
+
+.dark-mode .navbar a {
+  color: #ffffff;
+}
+ {
+  background-color: #004d40;
+  overflow-x: auto;
+  white-space: nowrap;
+  padding: 10px 0;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar a {
+  display: inline-block;
+  color: white;
+  padding: 10px 15px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.navbar a:hover {
+  background-color: #00796b;
+}
+
+/* For small screens */
+@media (max-width: 600px) {
+  .navbar a {
+    display: block;
+    padding: 12px;
+    font-size: 18px;
+  }
+}
+
+
+  <meta charset="UTF-8">
+  <title>Semester Books</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body<button onclick="toggleDarkMode()" style="position:fixed; top:10px; right:10px;">🌓</button>
+nav class="navbar">
+  <a href="index.html">Home</a>
+  <a href="standard-books.html">Standard Books</a>
+  <a href="semester-books.html">Semester Books</a>
+  <a href="notes.html">Notes</a>
+  <a href="downloads.html">Downloads</a>
+</nav>
+{ font-family: Arial, sans-serif; padding: 15px; }
+    h2 { color: #2b5797; margin-top: 30px; }
+    ul { list-style-type: none; padding-left: 0; }
+    li { margin-bottom: 8px; }
+    .semester-section {
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      padding: 10px;
+      margin-bottom: 20px;
+      background: #f9f9f9;
+    }
+    .download-btn {
+      background: #0078d4;
+      color: white;
+      padding: 5px 10px;
+      border-radius: 4px;
+      text-decoration: none;
+      font-size: 14px;
+<script>
+function toggleDarkMode() {
+  document.body.classList.toggle("dark-mode");
+}
+</script<script>
+function goBack() {
+  window.history.back();
+}
+</script>
+<div id="navbar-container"></div>
+
+<script>
+  fetch("navbar.html")
+    .then(res => res.text())
+    .then(data => {
+      document.getElementById("navbar-container").innerHTML = data;
+    });
+</script>
+<div id="navbar-container"></div>
+
+<script>
+  fetch("navbar.html")
+    .then(res => res.text())
+    .then(data => {
+      document.getElementById("navbar-container").innerHTML = data;
+    });
+</script>
+

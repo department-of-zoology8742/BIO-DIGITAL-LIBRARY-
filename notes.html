@@ -1,0 +1,237 @@
+<button onclick="goBack()" style="margin: 10px;">⬅️ Back</button>
+DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Class Notes</title>
+  <link rel="stylesheet" href="style.css">
+<style..dark-mode {
+  background-color: #121212;
+  color: #e0e0e0;
+}
+
+.dark-mode .navbar {
+  background-color: #1e1e1e;
+}
+
+.dark-mode .navbar a {
+  color: #ffffff;
+}
+ {
+  background-color: #004d40;
+  overflow-x: auto;
+  white-space: nowrap;
+  padding: 10px 0;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar a {
+  display: inline-block;
+  color: white;
+  padding: 10px 15px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.navbar a:hover {
+  background-color: #00796b;
+}
+
+/* For small screens */
+@media (max-width: 600px) {
+  .navbar a {
+    display: block;
+    padding: 12px;
+    font-size: 18px;
+  }
+}
+
+.navbar {
+  background-color: #004d40;
+  overflow-x: auto;
+  white-space: nowrap;
+  padding: 10px 0;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar a {
+  display: inline-block;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  background-color: #00796b;
+}
+</style>
+ <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 15px;
+      background: #f7f9fc;
+    }
+
+    h1 {
+      color: #2b5797;
+    }
+
+    .notes-section {
+      background: #ffffff;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      padding: 15px;
+      margin-bottom: 20px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #333;
+      margin-top: 0;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 10px;
+    }
+
+    .download-btn {
+      background-color: #00695c;
+      color: white;
+      text-decoration: none;
+      padding: 6px 10px;
+      border-radius: 4px;
+      margin-left: 10px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Class Notes – Semester-wise</h1>
+
+  <!-- Semester 1 -->
+  <div class="notes-section">
+    <h2>Semester 1</h2>
+    <ul>
+      <li>Introduction to Biology Notes
+        <a href="#" class="download-btn" download>Download</a>
+      </li>
+      <li>Cell Structure Summary
+        <a href="#" class="download-btn" download>Download</a>
+      </li>
+    </ul>
+  </div>
+
+  <!-- Semester 2 -->
+  <div class="notes-section">
+    <h2>Semester 2</h2>
+    <ul>
+      <li>Animal Physiology Notes
+        <a href="#" class="download-btn" download>Download</a>
+      </li>
+    </ul>
+  </div>
+
+  <!-- Semester 3 -->
+  <div class="notes-section">
+    <h2>Semester 3</h2>
+    <ul>
+      <li>Biochemistry Handwritten Notes
+        <a href="#" class="download-btn" download>Download</a>
+      </li>
+    </ul>
+  </div>
+
+  <!-- Semester 4 -->
+  <div class="notes-section">
+    <h2>Semester 4</h2>
+    <ul>
+      <li>Genetics Lecture Notes
+        <a href="#" class="download-btn" download>Download</a>
+      </li>
+    </ul>
+  </div>
+
+  <!-- Semester 5 -->
+  <div class="notes-section">
+    <h2>Semester 5</h2>
+    <ul>
+      <li>Immunology Key Concepts
+        <a href="#" class="download-btn" download>Download</a>
+      </li>
+    </ul>
+  </div>
+
+  <!-- Semester 6 -->
+  <div class="notes-section">
+    <h2>Semester 6</h2>
+    <ul>
+      <li>Ecology Overview Notes
+        <a href="#" class="download-btn" download>Download</a>
+      </li>
+    </ul>
+  </div>
+
+  <!-- Semester 7 -->
+  <div class="notes-section">
+    <h2>Semester 7</h2>
+    <ul>
+      <li>Biostatistics Quick Notes
+        <a href="#" class="download-btn" download>Download</a>
+      </li>
+    </ul>
+  </div>
+
+  <!-- Semester 8 -->
+  <div class="notes-section">
+    <h2>Semester 8</h2>
+    <ul>
+      <li>Research & Dissertation Notes
+        <a href="#" class="download-btn" download>Download</a>
+      </li>
+    </ul>
+  </div>
+
+  <p style="color: gray; margin-top: 30px;">New content can be uploaded and downloaded anytime.</p>
+
+</body<<button onclick="toggleDarkMode()" style="position:fixed; top:10px; right:10px;">🌓</button>
+nav class="navbar">
+  <a href="index.html">Home</a>
+  <a href="standard-books.html">Standard Books</a>
+  <a href="semester-books.html">Semester Books</a>
+  <a href="notes.html">Notes</a>
+  <a href="downloads.html">Downloads</a>
+</nav>
+
+</html>
+<script>
+function toggleDarkMode() {
+  document.body.classList.toggle("dark-mode");
+}
+</script<script>
+function goBack() {
+  window.history.back();
+}
+</script>
+<div id="navbar-container"></div>
+
+<script>
+  fetch("navbar.html")
+    .then(res => res.text())
+    .then(data => {
+      document.getElementById("navbar-container").innerHTML = data;
+    });
+</script>
+

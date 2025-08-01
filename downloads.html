@@ -1,0 +1,149 @@
+<button onclick="goBack()" style="margin: 10px;">⬅️ Back</button>
+DOCTYPE html>
+<html>
+<head<style>
+.navbar {
+  background-color: #004d40;
+  overflow-x: auto;
+  white-space: nowrap;
+  padding: 10px 0;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar a {
+  display: inline-block;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  background-color: #00796b;
+}
+</style>..dark-mode {
+  background-color: #121212;
+  color: #e0e0e0;
+}
+
+.dark-mode .navbar {
+  background-color: #1e1e1e;
+}
+
+.dark-mode .navbar a {
+  color: #ffffff;
+}
+ {
+  background-color: #004d40;
+  overflow-x: auto;
+  white-space: nowrap;
+  padding: 10px 0;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar a {
+  display: inline-block;
+  color: white;
+  padding: 10px 15px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.navbar a:hover {
+  background-color: #00796b;
+}
+
+/* For small screens */
+@media (max-width: 600px) {
+  .navbar a {
+    display: block;
+    padding: 12px;
+    font-size: 18px;
+  }
+}
+
+
+  <title>Downloads</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <style>
+    body { font-family: sans-serif; padding: 15px; background: #f9f9f9; }
+    .file {
+      background: #fff;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+    .file button {
+      background-color: #e53935;
+      color: white;
+      border: none;
+      padding: 5px 10px;
+      border-radius: 4px;
+      float: right;
+    }
+  </style>
+</head>
+<body>
+  <h1>Downloaded Content</h1>
+  <div id="downloads-list"></div>
+
+  <script>
+    const downloads = JSON.parse(localStorage.getItem('downloads') || "[]");
+    const list = document.getElementById("downloads-list");
+
+    function renderList() {
+      list.innerHTML = '';
+      downloads.forEach((item, index) => {
+        const div = document.createElement("div");
+        div.className = "file";
+        div.innerHTML = item.name + 
+          "<button onclick='deleteDownload(" + index + ")'>Delete</button>";
+        list.appendChild(div);
+      });
+    }
+
+    function deleteDownload(index) {
+      downloads.splice(index, 1);
+      localStorage.setItem("downloads", JSON.stringify(downloads));
+      renderList();
+    }
+
+    renderList();
+  </script<script>
+function goBack() {
+  window.history.back();
+}
+</script>
+
+</body<button onclick="toggleDarkMode()" style="position:fixed; top:10px; right:10px;">🌓</button>
+nav class="navbar">
+  <a href="index.html">Home</a>
+  <a href="standard-books.html">Standard Books</a>
+  <a href="semester-books.html">Semester Books</a>
+  <a href="notes.html">Notes</a>
+  <a href="downloads.html">Downloads</a>
+</nav>
+
+</html>
+<script>
+function toggleDarkMode() {
+  document.body.classList.toggle("dark-mode");
+}
+</script>
+<div id="navbar-container"></div>
+
+<script>
+  fetch("navbar.html")
+    .then(res => res.text())
+    .then(data => {
+      document.getElementById("navbar-container").innerHTML = data;
+    });
+</script>

@@ -1,0 +1,16 @@
+<nav class="navbar">
+  <a href="index.html">Home</a>
+  <a href="standard-books.html">Standard Books</a>
+  <a href="semester-books.html">Semester Books</a>
+  <a href="notes.html">Notes</a>
+  <a href="downloads.html">Downloads</a>
+</nav>
+<div id="navbar-container"></div>
+
+<script>
+  fetch("navbar.html")
+    .then(res => res.text())
+    .then(data => {
+      document.getElementById("navbar-container").innerHTML = data;
+    });
+</script>

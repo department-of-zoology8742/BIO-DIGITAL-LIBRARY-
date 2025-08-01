@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head<style>
+.navbar {
+  background-color: #004d40;
+  overflow-x: auto;
+  white-space: nowrap;
+  padding: 10px 0;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar a {
+  display: inline-block;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  background-color: #00796b;
+}
+</style.dark-mode {
+  background-color: #121212;
+  color: #e0e0e0;
+}
+
+.dark-mode .navbar {
+  background-color: #1e1e1e;
+}
+
+.dark-mode .navbar a {
+  color: #ffffff;
+}
+navbar {
+  background-color: #004d40;
+  overflow-x: auto;
+  white-space: nowrap;
+  padding: 10px 0;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar a {
+  display: inline-block;
+  color: white;
+  padding: 10px 15px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.navbar a:hover {
+  background-color: #00796b;
+}
+
+/* For small screens */
+@media (max-width: 600px) {
+  .navbar a {
+    display: block;
+    padding: 12px;
+    font-size: 18px;
+  }
+}
+
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Biology Digital Library</title>
+  <link rel="manifest" href="manifest.json" />
+  <style>
+    body { font-family: Arial; padding: 20px; margin: 0; background: #f0f8ff; }
+    h1 { text-align: center; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+      padding: 20px;
+    }
+    .button {
+      background: #00796b;
+      color: white;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+      text-decoration: none;
+      font-size: 18px;
+    }
+  <style>
+.navbar {
+  background-color: #004d40;
+  overflow-x: auto;
+  white-space: nowrap;
+  padding: 10px 0;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar a {
+  display: inline-block;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  background-color: #00796b;
+}
+</style>
+</style>
+</head>
+<body>
+  <h1>Biology Digital Library</h1>
+  <div class="grid">
+    <a href="standard-books.html" class="button">Standard Books</a>
+    <a href="notes.html" class="button">Class Notes</a>
+    <a href="semester-books.html" class="button">Semester Books</a>
+    <a href="schedule.html" class="button">Class Schedule</a>
+    <a href="downloads.html" class="button">Downloads</a>
+  </div>
+  <script><script>
+function goBack() {
+  window.history.back();
+}
+</script>
+
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('service-worker.js');
+    }
+  </script>
+</body<button onclick="toggleDarkMode()" style="position:fixed; top:10px; right:10px;">🌓</button>
+nav class="navbar">
+  <a href="index.html">Home</a>
+  <a href="standard-books.html">Standard Books</a>
+  <a href="semester-books.html">Semester Books</a>
+  <a href="notes.html">Notes</a>
+  <a href="downloads.html">Downloads</a>
+</nav>
+
+</html>
+<script>
+function toggleDarkMode() {
+  document.body.classList.toggle("dark-mode");
+}
+</script><div id="navbar-container"></div>
+
+<script>
+  fetch("navbar.html")
+    .then(res => res.text())
+    .then(data => {
+      document.getElementById("navbar-container").innerHTML = data;
+    });
+</script<div id="navbar-container"></div>
+
+<script>
+  fetch("navbar.html")
+    .then(res => res.text())
+    .then(data => {
+      document.getElementById("navbar-container").innerHTML = data;
+    });
+</script>
+
+

@@ -1,0 +1,216 @@
+<button onclick="goBack()" style="margin: 10px;">⬅️ Back</button>
+DOCTYPE html>
+<html lang="en">
+<head<style>
+.navbar {
+  background-color: #004d40;
+  overflow-x: auto;
+  white-space: nowrap;
+  padding: 10px 0;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar a {
+  display: inline-block;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  background-color: #00796b;
+}
+</.dark-mode {
+  background-color: #121212;
+  color: #e0e0e0;
+}
+
+.dark-mode .navbar {
+  background-color: #1e1e1e;
+}
+
+.dark-mode .navbar a {
+  color: #ffffff;
+}
+.navbar {
+  background-color: #004d40;
+  overflow-x: auto;
+  white-space: nowrap;
+  padding: 10px 0;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar a {
+  display: inline-block;
+  color: white;
+  padding: 10px 15px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.navbar a:hover {
+  background-color: #00796b;
+}
+
+/* For small screens */
+@media (max-width: 600px) {
+  .navbar a {
+    display: block;
+    padding: 12px;
+    font-size: 18px;
+  }
+}
+
+
+  <meta charset="UTF-8">
+  <title>Class & Exam Schedule</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; background: #f9f9f9; }
+    h1, h2 { color: #1a237e; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 30px;
+      background-color: white;
+    }
+    th, td {
+      border: 1px solid #ccc;
+      padding: 10px;
+      text-align: center;
+    }
+    th { background-color: #3f51b5; color: white; }
+    .download-btn {
+      display: inline-block;
+      background: #43a047;
+      color: white;
+      padding: 7px 14px;
+      border-radius: 4px;
+      text-decoration: none;
+      margin-top: 10px;
+    }
+    .section {
+      background: #ffffff;
+      padding: 15px;
+      border-radius: 6px;
+      margin-bottom: 20px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Class & Exam Schedule</h1>
+
+  <div class="section">
+    <h2>Weekly Class Timetable</h2>
+    <table>
+      <tr>
+        <th>Day</th>
+        <th>9:00 - 10:00</th>
+        <th>10:00 - 11:00</th>
+        <th>11:15 - 12:15</th>
+        <th>12:15 - 1:15</th>
+      </tr>
+      <tr>
+        <td>Monday</td>
+        <td>Cell Biology</td>
+        <td>Biochemistry</td>
+        <td>Break</td>
+        <td>Botany</td>
+      </tr>
+      <tr>
+        <td>Tuesday</td>
+        <td>Zoology</td>
+        <td>Ecology</td>
+        <td>Break</td>
+        <td>Genetics</td>
+      </tr>
+      <tr>
+        <td>Wednesday</td>
+        <td>Immunology</td>
+        <td>Practical</td>
+        <td>Break</td>
+        <td>Botany</td>
+      </tr>
+      <tr>
+        <td>Thursday</td>
+        <td>Biochemistry</td>
+        <td>Zoology</td>
+        <td>Break</td>
+        <td>Project Work</td>
+      </tr>
+      <tr>
+        <td>Friday</td>
+        <td>Genetics</td>
+        <td>Ecology</td>
+        <td>Break</td>
+        <td>Cell Biology</td>
+      </tr>
+    </table>
+    <a href="#" class="download-btn" download>Download Class Schedule PDF</a>
+  </div>
+
+  <div class="section">
+    <h2>Upcoming Exam Schedule</h2>
+    <table>
+      <tr>
+        <th>Date</th>
+        <th>Subject</th>
+        <th>Time</th>
+      </tr>
+      <tr>
+        <td>15 August 2025</td>
+        <td>Biochemistry</td>
+        <td>10:00 AM - 1:00 PM</td>
+      </tr>
+      <tr>
+        <td>17 August 2025</td>
+        <td>Zoology</td>
+        <td>10:00 AM - 1:00 PM</td>
+      </tr>
+      <tr>
+        <td>19 August 2025</td>
+        <td>Genetics</td>
+        <td>10:00 AM - 1:00 PM</td>
+      </tr>
+    </table>
+    <a href="#" class="download-btn" download>Download Exam Schedule PDF</a>
+  </div>
+
+</body<button onclick="toggleDarkMode()" style="position:fixed; top:10px; right:10px;">🌓</button>
+nav class="navbar">
+  <a href="index.html">Home</a>
+  <a href="standard-books.html">Standard Books</a>
+  <a href="semester-books.html">Semester Books</a>
+  <a href="notes.html">Notes</a>
+  <a href="downloads.html">Downloads</a>
+</nav>
+
+</html>
+<script>
+function toggleDarkMode() {
+  document.body.classList.toggle("dark-mode");
+}
+</script<script>
+function goBack() {
+  window.history.back();
+}
+</script>
+<div id="navbar-container"></div>
+
+<script>
+  fetch("navbar.html")
+    .then(res => res.text())
+    .then(data => {
+      document.getElementById("navbar-container").innerHTML = data;
+    });
+</script>
+
